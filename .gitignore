@@ -1,0 +1,8 @@
+# R workspace files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generated output, except the shared analysis dataset
+output/*
+!output/analysis_data.rds
